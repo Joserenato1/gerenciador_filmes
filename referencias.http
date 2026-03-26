@@ -1,0 +1,55 @@
+### Teste de Health Check
+GET http://localhost:3000/
+
+###
+GET http://localhost:3000/usuarios
+###
+
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+ "nome": "Vinicius",
+ "senha": "12345"
+}
+
+###
+PUT http://localhost:3000/usuarios/4
+Content-Type: application/json
+
+{
+ "nome": "Benicio",
+ "senha": "leaf green"
+}
+
+###
+DELETE http://localhost:3000/usuarios/3
+
+
+###
+GET http://localhost:3000/filmes
+###
+
+POST http://localhost:3000/filmes
+Content-Type: application/json
+
+{
+ "titulo": "Jumanji",
+ "genero": "Ação",
+ "ano_lancamento": "1995",
+ "diretor": "Jake Kasdan"
+}
+
+###
+PUT http://localhost:3000/filmes/4
+Content-Type: application/json
+
+{
+ "titulo": "Click",
+ "genero": "Comédia/Fantasia",
+ "ano_lancamento": "2006",
+ "diretor": "Frank Coraci"
+}
+
+###
+DELETE http://localhost:3000/filmes/3
